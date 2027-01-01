@@ -27,3 +27,4 @@ name,distance,date,city,country,duration,pace,gpxfilename,validroutepoints
 "Montjuïc - Tibidabo",10,2026-11-01,"Barcelona","Spain",0:53:23,0:05:21,Cursa_Montjuïc_Tibidabo_10_km.gpx,true
 "Gran Carrera del Mediterraneo",21.1,2026-11-08,"Alicante","Spain",1:58:24,0:05:38,Gran_Carrera_del_Mediterráneo_21km_Alicante_Santa_Pola.gpx,true
 "Cursa de les Empreses",10,2026-12-13,"L'Hospitalet de Llobregat","Spain",0:51:52,0:05:11,Cursa_de_les_Empreses_10_km.gpx,true
+"Cursa dels Nassos 2026",10,2026-12-31,"Barcelona","Spain",0:52:54,0:05:18,Cursa_dels_Nassos_2026_10km.gpx,true
